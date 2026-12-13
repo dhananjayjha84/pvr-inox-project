@@ -2,7 +2,7 @@
 
 An end-to-end business intelligence project that analyses cinema bookings and food sales to show where revenue comes from and how performance compares to FY26 benchmarks.
 
-🔗 **Live dashboard:** [Tabluea Public Link](https://public.tableau.com/views/PVRINOXBusinessPerformnceFY26/PVRINOXDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link).
+🔗 **Live dashboard:** [Tableau Public Link](https://public.tableau.com/views/PVRINOXBusinessPerformnceFY26/PVRINOXDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link).
 
 ![Dashboard preview](PVR%20INOX%20DASHBOARD.png)
 
