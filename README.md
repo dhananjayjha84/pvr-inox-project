@@ -29,7 +29,7 @@ This project analyses **285K bookings** and **232K food orders** for a multi-cit
 | Excel | Source dataset |
 
 ## 🗂️ Dataset
-[PVR_INOX_PowerBI_Project_Dataset.xlsx](PVR_INOX_PowerBI_Project_Dataset.xlsx)
+[PVR_INOX_Project_Dataset.xlsx](PVR_INOX_PowerBI_Project_Dataset.xlsx)
 
 | Sheet | Contents |
 |---|---|
